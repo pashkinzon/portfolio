@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pavel Polishchuk — Data Portfolio</title>
   <meta name="description" content="Portfolio of Pavel Polishchuk — data analyst and builder of dashboards, analytics tools, and practical interfaces." />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <div class="page-shell">
@@ -76,45 +76,57 @@
         </article>
       </section>
 
-      <footer class="footer" id="contact">
-        <a class="footer-email" href="mailto:pavel.polishchuk@proton.me">pavel.polishchuk@proton.me</a>
-      </footer>
       </section>
 
       <section class="long-sections" aria-label="Detailed portfolio sections">
+        <div class="section-heading-line detail-section-heading"><span>About me</span><i aria-hidden="true"></i></div>
         <article class="detail-panel about-panel">
-          <p class="section-label">About</p>
           <h2>From repeated questions to reusable tools.</h2>
           <p>I am a working student in a data/business/IT-related role and a mathematics student in Germany. My projects usually start with scattered files, repeated manual work, and business questions that need structure.</p>
           <p>I focus on building understandable dashboards, practical interfaces, and analysis workflows that are useful for non-technical users — not just technically correct.</p>
         </article>
 
         <article class="detail-panel process-panel" id="skills">
-          <p class="section-label">How I work</p>
-          <div class="process-grid">
-            <div><span>01</span><h3>Messy input</h3><p>Excel files, sales data, product hierarchies, unclear definitions, repeated questions.</p></div>
-            <div><span>02</span><h3>Structured logic</h3><p>Clean data model, KPIs, filters, understandable labels, user-tested explanations.</p></div>
-            <div><span>03</span><h3>Useful output</h3><p>Dashboards, exports, small tools, and interfaces people can actually use.</p></div>
+          <div class="stack-grid">
+            <div><span>Programming</span><p>Python · PySpark · SQL · JavaScript · HTML/CSS</p></div>
+            <div><span>Data & BI</span><p>Looker · Zeppelin · Jupyter Notebooks · Excel · BDA Cluster</p></div>
+            <div><span>Automation</span><p>VBA · APIs · Microsoft Workflows</p></div>
+          </div>
+          <div class="career-block">
+            <div class="career-row"><time>Oct 2024 — present</time><strong>Data Analyst · Working Student</strong><span class="career-company"><img src="assets/logo-dm.webp" alt="dm-drogerie markt" /></span></div>
+            <div class="career-row"><time>Oct 2023 — Sep 2024</time><strong>Operations Associate → Operational Manager</strong><span class="career-company career-company-flink"><img src="assets/logo-flink.png" alt="Flink SE" /></span></div>
           </div>
         </article>
 
-        <article class="detail-panel projects-panel">
-          <p class="section-label">Selected projects</p>
-          <h2>Three anonymized case studies for the first version.</h2>
-          <div class="case-list">
-            <button data-project="layout"><span>01</span> Layoutbausteine Dynamik Dashboard <em>Open case study ↗</em></button>
-            <button data-project="fuks"><span>02</span> FUKS Assortment-Shift Dashboard <em>Open case study ↗</em></button>
-            <button data-project="cafe"><span>03</span> Local Café / Restaurant Website <em>Open case study ↗</em></button>
+        <div class="section-heading-line detail-section-heading"><span>Built independently</span><i aria-hidden="true"></i></div>
+        <article class="detail-panel projects-panel proud-panel">
+          <h2>Projects I’m proud of.</h2>
+          <div class="proud-grid">
+            <a class="proud-card" href="https://paws-for-georgia.onrender.com/" target="_blank" rel="noreferrer">
+              <span class="proud-logo"><img src="assets/logo-paws-georgia.png" alt="Paws from Georgia" /></span>
+              <span class="proud-copy"><strong>Paws from Georgia</strong><small>Adoption website for Georgian dogs</small><em>Visit project ↗</em></span>
+            </a>
+            <a class="proud-card proud-card-dark" href="https://flights-history.onrender.com/" target="_blank" rel="noreferrer">
+              <span class="proud-logo"><img src="assets/logo-flights-history.png" alt="Flights History" /></span>
+              <span class="proud-copy"><strong>Flights History</strong><small>My personal flight and travel history</small><em>Visit project ↗</em></span>
+            </a>
+            <a class="proud-card" href="https://pashkinzon.github.io/manya-platform-prototype/" target="_blank" rel="noreferrer">
+              <span class="proud-logo"><img src="assets/logo-manya.png" alt="Маня" /></span>
+              <span class="proud-copy"><strong>Маня</strong><small>Free mental-health articles in Russian</small><em>Visit project ↗</em></span>
+            </a>
           </div>
         </article>
 
         <article class="detail-panel cv-panel" id="cv">
-          <p class="section-label">CV</p>
           <h2>The serious PDF version.</h2>
           <p>This website gives a visual overview of how I think and build. The CV contains the structured timeline, education, work experience, and skills.</p>
           <a class="button-solid" href="assets/Pavel_Polishchuk_CV.pdf" download>Download CV ↗</a>
         </article>
       </section>
+
+      <footer class="site-footer" id="contact">
+        <a href="mailto:pavel.polishchuk@proton.me">pavel.polishchuk@proton.me</a>
+      </footer>
 
     </main>
   </div>
@@ -153,6 +165,6 @@
     <button class="modal-arrow modal-arrow-next" data-project-nav="next" aria-label="Next project">→</button>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>
