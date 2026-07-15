@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavel Polishchuk — Data Portfolio</title>
+  <meta name="description" content="Portfolio of Pavel Polishchuk — data analyst and builder of dashboards, analytics tools, and practical interfaces." />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <div class="page-shell">
+    <main class="poster" id="top">
+      <section class="cover" aria-label="Portfolio cover">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>by pavel</span>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#cv">CV</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section class="hero-feature" aria-label="Portfolio overview">
+        <div class="hero-copy block">
+          <h1>Pavel<br />Polishchuk</h1>
+          <p class="hero-line">I turn messy data into clear dashboards and useful tools.</p>
+          <div class="hero-actions">
+            <a class="hero-button hero-button-dark" href="#projects">View projects <span>↗</span></a>
+            <a class="hero-button" href="assets/Pavel_Polishchuk_CV.pdf" download>Download CV <span>↓</span></a>
+            <a class="hero-button" href="mailto:pavel.polishchuk@proton.me">Contact me <span>↗</span></a>
+          </div>
+        </div>
+
+        <article class="hero-portrait block" id="about">
+          <figure class="media frame city-frame">
+            <img src="assets/about-photo.jpg" alt="Pavel Polishchuk at home with his dog" onerror="this.classList.add('missing')" />
+          </figure>
+        </article>
+
+        <article class="featured-project block" id="projects">
+          <p class="eyebrow">Featured project</p>
+          <h2>Layout impact dashboard</h2>
+          <p class="featured-copy">Conceived and built entirely from scratch—from the original idea and KPI logic to the complete working dashboard.</p>
+          <p class="usage-proof"><strong>30 people</strong> across Sortiment Begleitung, Space Planning, and Beratungsservice use it every week.</p>
+          <button class="card-button" data-project="layout" aria-label="Open Layoutbausteine project details">
+            <img src="assets/project-layout-dashboard.png" alt="Layout impact dashboard" onerror="this.classList.add('missing')" />
+          </button>
+        </article>
+      </section>
+
+      <div class="more-projects-heading"><span>More projects</span><i></i></div>
+      <section class="more-projects" aria-label="More projects">
+        <article class="project-preview project-image">
+          <button class="card-button" data-project="fuks" aria-label="Open FUKS dashboard project details">
+            <img src="assets/project-fuks-dashboard.png" alt="Assortment analysis dashboard" onerror="this.classList.add('missing')" />
+          </button>
+        </article>
+        <article class="project-preview project-copy">
+          <p class="caption serif"><strong>Assortment & product analysis.</strong><br />Turning product movement into a fast, visual review workflow.</p>
+          <p class="usage-proof"><strong>About 20 people</strong> in Sortiment Begleitung use it every month.</p>
+        </article>
+
+        <article class="project-preview project-image">
+          <button class="card-button" data-project="cafe" aria-label="Open café website project details">
+            <img src="assets/project-cafe-website.png" alt="Local restaurant website" onerror="this.classList.add('missing')" />
+          </button>
+        </article>
+        <article class="project-preview project-copy">
+          <p class="caption serif"><strong>Local business website.</strong><br />A practical menu and ordering interface that staff can maintain.</p>
+          <p class="usage-proof"><strong>Publicly available</strong> for price review and contacting the café.</p>
+        </article>
+      </section>
+
+      <footer class="footer" id="contact">
+        <a class="footer-email" href="mailto:pavel.polishchuk@proton.me">pavel.polishchuk@proton.me</a>
+      </footer>
+      </section>
+
+      <section class="long-sections" aria-label="Detailed portfolio sections">
+        <article class="detail-panel about-panel">
+          <p class="section-label">About</p>
+          <h2>From repeated questions to reusable tools.</h2>
+          <p>I am a working student in a data/business/IT-related role and a mathematics student in Germany. My projects usually start with scattered files, repeated manual work, and business questions that need structure.</p>
+          <p>I focus on building understandable dashboards, practical interfaces, and analysis workflows that are useful for non-technical users — not just technically correct.</p>
+        </article>
+
+        <article class="detail-panel process-panel" id="skills">
+          <p class="section-label">How I work</p>
+          <div class="process-grid">
+            <div><span>01</span><h3>Messy input</h3><p>Excel files, sales data, product hierarchies, unclear definitions, repeated questions.</p></div>
+            <div><span>02</span><h3>Structured logic</h3><p>Clean data model, KPIs, filters, understandable labels, user-tested explanations.</p></div>
+            <div><span>03</span><h3>Useful output</h3><p>Dashboards, exports, small tools, and interfaces people can actually use.</p></div>
+          </div>
+        </article>
+
+        <article class="detail-panel projects-panel">
+          <p class="section-label">Selected projects</p>
+          <h2>Three anonymized case studies for the first version.</h2>
+          <div class="case-list">
+            <button data-project="layout"><span>01</span> Layoutbausteine Dynamik Dashboard <em>Open case study ↗</em></button>
+            <button data-project="fuks"><span>02</span> FUKS Assortment-Shift Dashboard <em>Open case study ↗</em></button>
+            <button data-project="cafe"><span>03</span> Local Café / Restaurant Website <em>Open case study ↗</em></button>
+          </div>
+        </article>
+
+        <article class="detail-panel cv-panel" id="cv">
+          <p class="section-label">CV</p>
+          <h2>The serious PDF version.</h2>
+          <p>This website gives a visual overview of how I think and build. The CV contains the structured timeline, education, work experience, and skills.</p>
+          <a class="button-solid" href="assets/Pavel_Polishchuk_CV.pdf" download>Download CV ↗</a>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close></div>
+    <button class="modal-arrow modal-arrow-prev" data-project-nav="prev" aria-label="Previous project">←</button>
+    <article class="modal-card">
+      <button class="modal-close" data-close aria-label="Close project details">×</button>
+      <p class="section-label" id="modal-kicker">Case study</p>
+      <h2 id="modal-title">Project title</h2>
+      <p class="modal-note">Portfolio case study recreated with anonymized data.</p>
+      <figure class="modal-visual">
+        <img id="modal-image" src="assets/project-layout-dashboard.png" alt="Recreated layout performance dashboard with KPI cards and charts" />
+        <figcaption id="modal-image-caption">Recreated interface · anonymized data</figcaption>
+      </figure>
+      <div class="modal-grid">
+        <div>
+          <h3>Context</h3>
+          <p id="modal-context"></p>
+        </div>
+        <div>
+          <h3>My contribution</h3>
+          <p id="modal-contribution"></p>
+        </div>
+        <div>
+          <h3>Tools / skills</h3>
+          <p id="modal-tools"></p>
+        </div>
+        <div>
+          <h3>Outcome</h3>
+          <p id="modal-outcome"></p>
+        </div>
+      </div>
+    </article>
+    <button class="modal-arrow modal-arrow-next" data-project-nav="next" aria-label="Next project">→</button>
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
