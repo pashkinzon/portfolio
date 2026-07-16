@@ -194,3 +194,9 @@ Also, each Version should save a screenshot of the main page in a version_screen
 - Added responsive styling for the language control and updated asset cache-busting parameters
 
 **Verification:** Confirmed English and German navigation, hero, project, biography, career, independent-project, CV, and modal content; verified language persistence, translated department names, clean image loading, and two CV links with `target="_blank"` and no `download` attribute.
+
+## Version 11 — German hero button containment
+
+- Allowed the longer German hero button labels to wrap within their boxes instead of overlapping neighboring buttons.
+- Kept the arrow icons fixed at the right edge and preserved the single-line English layout.
+- Updated the stylesheet and script cache versions so the fix is visible immediately after deployment.
