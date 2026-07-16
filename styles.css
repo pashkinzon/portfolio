@@ -71,6 +71,7 @@ button { font: inherit; color: inherit; }
   font-weight: 720;
 }
 .brand-dot { width: 22px; height: 22px; border-radius: 999px; background: var(--ink); }
+.header-actions { display: flex; align-items: center; gap: clamp(18px, 2.2vw, 36px); }
 .nav { display: flex; gap: clamp(28px, 4.4vw, 72px); font-size: .9rem; letter-spacing: .075em; }
 .nav a, .socials a { position: relative; }
 .nav a::after, .socials a::after {
@@ -86,6 +87,10 @@ button { font: inherit; color: inherit; }
   transition: transform .25s ease;
 }
 .nav a:hover::after, .socials a:hover::after { transform: scaleX(1); transform-origin: left; }
+.language-toggle { display: inline-flex; align-items: center; gap: 5px; padding: 7px 9px; border: 1.5px solid var(--ink); border-radius: 999px; background: transparent; cursor: pointer; font-size: .7rem; font-weight: 900; letter-spacing: .04em; }
+.language-toggle span { opacity: .42; transition: opacity .2s ease; }
+.language-toggle span.is-active { opacity: 1; }
+.language-toggle i { font-style: normal; opacity: .38; }
 
 .hero-grid {
   flex: none;
@@ -396,6 +401,7 @@ h1 {
   .cover { min-height: auto; display: block; }
   .site-header { align-items: flex-start; }
   .brand-dot { width: 22px; height: 22px; }
+  .header-actions { flex-direction: column-reverse; align-items: flex-end; gap: 12px; }
   .nav { flex-wrap: wrap; justify-content: flex-end; gap: 12px 18px; font-size: .78rem; letter-spacing: .04em; }
   .hero-grid, .long-sections { display: block; }
   .block, .detail-panel { margin-top: 34px; }

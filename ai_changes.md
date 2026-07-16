@@ -176,3 +176,21 @@ Also, each Version should save a screenshot of the main page in a version_screen
 - Updated cache-busting parameters for the refreshed presentation
 
 **Verification:** At desktop width, both separator rules end at the full grid edge, the career-row border is absent, and the CV and project panels share the same vertical center. Mobile stacking and image loading remain intact.
+
+---
+
+## Version 10 — 2026-07-16
+
+**AI:** OpenAI Codex
+
+**Prompt:** Translate the remaining German department names in English, make the portfolio available in English and German through a language toggle, and open the CV PDF in a new browser tab instead of downloading it immediately.
+
+**What changed:**
+- Added an EN/DE language toggle to the main header with persistent language preference
+- Added complete German translations for the visible portfolio content and all three project case-study modals
+- Replaced Sortiment Begleitung and Beratungsservice with Assortment Support and Advisory Services throughout the English content
+- Kept the native department names in the German translation
+- Changed both CV actions to open the PDF in a new tab without a forced download
+- Added responsive styling for the language control and updated asset cache-busting parameters
+
+**Verification:** Confirmed English and German navigation, hero, project, biography, career, independent-project, CV, and modal content; verified language persistence, translated department names, clean image loading, and two CV links with `target="_blank"` and no `download` attribute.
